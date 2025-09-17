@@ -1,0 +1,17 @@
+/* Basis-Layout */
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Hauptüberschrift */
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+/* Zweite Überschrift */
+h2 {
+  color: darkred;
+}
